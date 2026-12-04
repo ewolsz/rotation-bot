@@ -1,8 +1,8 @@
 # Rotation bot report
 
-Generated 2026-12-03 16:10 ET. Paper account.
+Generated 2026-12-04 05:48 ET. Paper account.
 
-Period: 2026-10-22 to 2026-12-02 (29 trading days)
+Period: 2026-10-22 to 2026-12-03 (30 trading days)
 
 ## Bot vs backtest
 
@@ -21,7 +21,7 @@ Period: 2026-10-22 to 2026-12-02 (29 trading days)
 | | return | worst drop |
 |---|---|---|
 | bot | +0.49% | -2.87% |
-| SPY | -3.23% | -10.68% |
+| SPY | -3.24% | -10.68% |
 
 Only 6 completed trades so far. Under about 40, these numbers are mostly noise; judge the bot later, not now.
 

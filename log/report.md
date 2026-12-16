@@ -1,8 +1,8 @@
 # Rotation bot report
 
-Generated 2026-12-15 10:41 ET. Paper account.
+Generated 2026-12-16 04:37 ET. Paper account.
 
-Period: 2026-10-22 to 2026-12-14 (37 trading days)
+Period: 2026-10-22 to 2026-12-15 (38 trading days)
 
 ## Bot vs backtest
 
@@ -12,16 +12,16 @@ Period: 2026-10-22 to 2026-12-14 (37 trading days)
 | win rate | 50.0% | 68.1% |
 | avg trade after costs | -0.86% | +0.22% |
 | avg win / avg loss | +1.96% / -3.67% | |
-| account return | -3.19% | |
+| account return | -4.06% | |
 | yearly rate | n/a | +7.10% |
-| worst drop | -3.66% | -10.90% |
+| worst drop | -4.52% | -10.90% |
 
 ## Bot vs holding SPY, same dates
 
 | | return | worst drop |
 |---|---|---|
-| bot | -3.19% | -3.66% |
-| SPY | -9.04% | -10.68% |
+| bot | -4.06% | -4.52% |
+| SPY | -9.87% | -10.84% |
 
 Only 8 completed trades so far. Under about 40, these numbers are mostly noise; judge the bot later, not now.
 
